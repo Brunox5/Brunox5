@@ -1,15 +1,28 @@
 # 👨🏻‍💻 Bruno
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor Full-Stack · Java · React · Node.js`**
 
-Sou o Bruno, desenvolvedor Full-Stack de Fortaleza, Ceará. Hoje trabalho principalmente no **DataGED**, um sistema de gestão eletrônica de documentos em Java EE usado por órgãos do judiciário, cuidando de tudo, do back-end em Servlets e JDBC até as telas em JSP. Também dou manutenção num portal em ASP Clássico.
+Desenvolvedor Full-Stack com experiência em sistemas corporativos que rodam em produção todos os dias, do banco de dados à interface. Gosto de entrar em sistemas grandes, entender a regra de negócio e entregar melhorias que funcionam de verdade, seja numa stack moderna ou num código legado.
 
-Em 2023 atuei como Desenvolvedor React Native e Full-Stack na Amma, de forma remota, criando APIs REST com Express.js, testes unitários, GraphQL e TypeScript, e construí um sistema de cadastros do zero.
+📍 Fortaleza, CE · 🌎 Aberto a trabalho remoto
 
-- 🔭 Trabalhando no **DataGED** (Java EE + MySQL + Tomcat)
-- 🌱 Começando o **Cola no Treino**, um app de treinos (front-end + back-end)
-- 🤖 Brincando com automação usando Selenium
-- 📍 Fortaleza, CE
+### 💼 O que eu já fiz
+
+- **Gestão eletrônica de documentos para o setor jurídico:** desenvolvimento e evolução de uma plataforma Java EE usada por tribunais, com arquitetura MVC em Servlets, JSP/JSTL, JDBC/MySQL e deploy em Apache Tomcat.
+- **Sistemas legados:** manutenção e evolução de portal em ASP Clássico.
+- **Mobile e APIs:** apps em React Native e APIs REST e GraphQL com Node.js, Express e TypeScript, com testes unitários.
+- **Do zero à produção:** construí um sistema de cadastros completo, da modelagem do banco até a interface.
+- **Automação:** bots com Selenium rodando em servidores Linux.
+
+### 🧭 Como eu trabalho
+
+- Entendo o problema de negócio antes de escrever código
+- Escrevo código que o próximo dev consegue manter
+- Transito bem entre front-end, back-end e banco de dados
+
+### 🌱 Atualmente
+
+Desenvolvendo o **Cola no Treino**, um app de treinos com front-end e back-end próprios.
 
 <p align="left">
     <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
