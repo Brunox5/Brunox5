@@ -12,7 +12,7 @@ Desenvolvedor Full-Stack com experiência em sistemas corporativos que rodam em 
 - **Sistemas legados:** manutenção e evolução de portal em ASP Clássico.
 - **Mobile e APIs:** apps em React Native e APIs REST e GraphQL com Node.js, Express e TypeScript, com testes unitários.
 - **Do zero à produção:** construí um sistema de cadastros completo, da modelagem do banco até a interface.
-- **Automação:** bots com Java rodando em servidores Linux.
+- **Automação:** bots com Selenium rodando em servidores Linux.
 
 ### 🧭 Como eu trabalho
 
@@ -46,30 +46,11 @@ Desenvolvendo o **Cola no Treino**, um app de treinos com front-end e back-end p
 ### 🤖 Linguagens e Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=react" alt="React / React Native" title="React / React Native" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=graphql" alt="GraphQL" title="GraphQL" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" title="Selenium" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="48" height="48" />
+  <img alt="Java, MySQL, JavaScript, TypeScript, React, Next.js, Node.js, Express, GraphQL, Selenium e Linux" src="https://skillicons.dev/icons?i=java,mysql,js,ts,react,nextjs,nodejs,express,graphql,selenium,linux&theme=dark&perline=11" />
 </p>
 
 ### 📊 Estatísticas
 
 <p align="left">
-  <img
-    alt="Estatísticas do GitHub"
-    height="180"
-    src="https://github-stats-extended.vercel.app/api?username=Brunox5&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-  <img
-    alt="Linguagens mais usadas"
-    height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Brunox5&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&hide=jupyter%20notebook&locale=pt-br"
-  />
+  <img alt="Resumo do perfil no GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brunox5&theme=tokyonight" />
 </p>
