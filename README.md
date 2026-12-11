@@ -25,28 +25,14 @@ Desenvolvedor Full-Stack com experiência em sistemas corporativos que rodam em 
 Desenvolvendo o **Cola no Treino**, um app de treinos com front-end e back-end próprios.
 
 <p align="left">
-    <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/SEU_USUARIO?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/SEU_USUARIO?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/SEU_USUARIO?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-    <a href="https://www.linkedin.com/in/SEU_LINKEDIN/">
+    <a href="https://www.linkedin.com/in/bruno-ribeiro-8a861a13b/">
         <img 
             alt="LinkedIn" 
             title="Conecte-se comigo no LinkedIn" 
             src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
         />
     </a>
-    <a href="mailto:SEU_EMAIL@exemplo.com">
+    <a href="mailto:brunoriebirox5@gmail.com">
         <img 
             alt="E-mail" 
             title="Mande um e-mail" 
