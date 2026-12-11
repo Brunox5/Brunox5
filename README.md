@@ -68,8 +68,9 @@ Desenvolvendo o **Cola no Treino**, um app de treinos com front-end e back-end p
 ### 📊 Estatísticas
 
 <p align="left">
-  <img 
-    alt="Estatísticas de contribuição" 
-    src="https://streak-stats.demolab.com/?user=Brunox5&theme=tokyonight&locale=pt_BR" 
-  />
+  <img alt="Estatísticas de contribuição" src="https://streak-stats.demolab.com/?user=Brunox5&theme=tokyonight&locale=pt_BR" />
+</p>
+
+<p align="left">
+  <img alt="Gráfico de contribuições no último ano" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brunox5&theme=tokyonight" />
 </p>
