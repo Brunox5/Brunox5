@@ -12,7 +12,7 @@ Desenvolvedor Full-Stack com experiência em sistemas corporativos que rodam em 
 - **Sistemas legados:** manutenção e evolução de portal em ASP Clássico.
 - **Mobile e APIs:** apps em React Native e APIs REST e GraphQL com Node.js, Express e TypeScript, com testes unitários.
 - **Do zero à produção:** construí um sistema de cadastros completo, da modelagem do banco até a interface.
-- **Automação:** bots com Selenium rodando em servidores Linux.
+- **Automação:** bots com Java rodando em servidores Linux.
 
 ### 🧭 Como eu trabalho
 
@@ -67,18 +67,9 @@ Desenvolvendo o **Cola no Treino**, um app de treinos com front-end e back-end p
 
 ### 📊 Estatísticas
 
-<p>
+<p align="left">
   <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-  <img 
-    align="left" 
-    alt="Linguagens mais usadas" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9&locale=pt-br" 
+    alt="Estatísticas de contribuição" 
+    src="https://streak-stats.demolab.com/?user=Brunox5&theme=tokyonight&locale=pt_BR" 
   />
 </p>
